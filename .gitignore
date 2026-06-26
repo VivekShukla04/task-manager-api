@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# Database
+*.db
+*.sqlite3
+
+# Environment
+.env
+*.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/npm-debug.log*
+
+# Docker
+docker-data/
+
+# Logs
+*.log
+logs/
+
+# Migrations
+backend/alembic/versions/*.py
+!backend/alembic/versions/.gitkeep
+
+# Postman
+postman/*.json
+!postman/.gitkeep
+!postman/task_manager.postman_collection.json
